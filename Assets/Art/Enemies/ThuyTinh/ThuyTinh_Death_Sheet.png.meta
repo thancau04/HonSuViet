@@ -1,0 +1,308 @@
+fileFormatVersion: 2
+guid: b4b030dc4fd328d4b82818da9effe0c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7169146032693240606
+    second: ThuyTinh_Death_Sheet_0
+  - first:
+      213: -2927840677172065312
+    second: ThuyTinh_Death_Sheet_1
+  - first:
+      213: -5291579397973416143
+    second: ThuyTinh_Death_Sheet_2
+  - first:
+      213: -6776376044170415263
+    second: ThuyTinh_Death_Sheet_3
+  - first:
+      213: -8440580092723002257
+    second: ThuyTinh_Death_Sheet_4
+  - first:
+      213: -6844757531713730499
+    second: ThuyTinh_Death_Sheet_5
+  - first:
+      213: -6391595590513999299
+    second: ThuyTinh_Death_Sheet_6
+  - first:
+      213: -8042882752235038716
+    second: ThuyTinh_Death_Sheet_7
+  - first:
+      213: -2511437530677625281
+    second: ThuyTinh_Death_Sheet_8
+  - first:
+      213: 1791256879075603918
+    second: ThuyTinh_Death_Sheet_9
+  - first:
+      213: -7466482593617591329
+    second: ThuyTinh_Death_Sheet_10
+  - first:
+      213: 2565723707575448148
+    second: ThuyTinh_Death_Sheet_11
+  - first:
+      213: 4562618299830807448
+    second: ThuyTinh_Death_Sheet_12
+  - first:
+      213: 4479953222464007027
+    second: ThuyTinh_Death_Sheet_13
+  - first:
+      213: 968209519554452760
+    second: ThuyTinh_Death_Sheet_14
+  - first:
+      213: -5303979239255991260
+    second: ThuyTinh_Death_Sheet_15
+  - first:
+      213: 7015028332919018819
+    second: ThuyTinh_Death_Sheet_16
+  - first:
+      213: -7089537012944142389
+    second: ThuyTinh_Death_Sheet_17
+  - first:
+      213: 1464152940777505786
+    second: ThuyTinh_Death_Sheet_18
+  - first:
+      213: 6597775773313929941
+    second: ThuyTinh_Death_Sheet_19
+  - first:
+      213: 3855356849026243531
+    second: ThuyTinh_Death_Sheet_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ThuyTinh_Death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1012
+        height: 872
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7729b709b0bd1f0428d5fc8eae5d31ed
+      internalID: -1631188756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThuyTinh_Death_1
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 0
+        width: 1012
+        height: 872
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1821577f551f0134da495c9a5e4f04c4
+      internalID: 1551153506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThuyTinh_Death_2
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 0
+        width: 1012
+        height: 872
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 916ee934d5e682f4596ecb84c3365245
+      internalID: -2102545463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThuyTinh_Death_3
+      rect:
+        serializedVersion: 2
+        x: 3036
+        y: 0
+        width: 1012
+        height: 872
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91ae3db27454534458f006745f07e9c0
+      internalID: 1676700051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThuyTinh_Death_4
+      rect:
+        serializedVersion: 2
+        x: 4048
+        y: 0
+        width: 1012
+        height: 872
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6d0b30d997ee18438a09d67a18666cd
+      internalID: 317314621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b475d168f25b7e64291bfdd961f9eb67
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ThuyTinh_Death_0: -1631188756
+      ThuyTinh_Death_1: 1551153506
+      ThuyTinh_Death_2: -2102545463
+      ThuyTinh_Death_3: 1676700051
+      ThuyTinh_Death_4: 317314621
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

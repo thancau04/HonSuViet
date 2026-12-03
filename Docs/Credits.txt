@@ -1,0 +1,22 @@
+HỒN SỬ VIỆT — SƠN TINH · THỦY TINH
+Phiên bản 1.0.0
+
+[Đồ án Thực hành Game 2D Action-Platformer]
+Thực hiện bởi: Nhóm HonSuVietTeam
+
+[Công nghệ & Engine]
+- Unity 6 LTS (6000.5.9f1) — Universal Render Pipeline (2D URP)
+- Unity Input System & TextMeshPro
+
+[Kiểu chữ (Font)]
+- Segoe UI Bold (Hệ thống Windows / Microsoft)
+
+[Mỹ thuật & Giao diện]
+- Bộ nhân vật Sơn Tinh, Thủy Tộc, Boss Thủy Tinh, môi trường Tản Viên,
+  hiệu ứng kỹ năng và giao diện phong cách Đông Sơn được thiết kế & xử lý
+  riêng cho dự án (có hỗ trợ AI tạo hình nguyên mẫu).
+
+[Âm thanh & Nhạc nền]
+- 3 bản nhạc nền (Menu, Màn chơi, Đấu Boss) và 26 hiệu ứng âm thanh
+  được biên tập, cắt chuẩn & cân chỉnh âm lượng riêng cho dự án.
+

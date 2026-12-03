@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35c467068e0f4944f8d5974a1c6be276, type: 3}
+  m_Name: Upg_DashCooldown
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  id: luot_may
+  displayName: "L\u01B0\u1EDBt M\xE2y"
+  description: "-30% h\u1ED3i chi\xEAu l\u01B0\u1EDBt (t\u1ED1i thi\u1EC3u 0.3\xD7)"
+  icon: {fileID: 21300000, guid: 5eeef104076c5d94da7e2a08ca493276, type: 3}
+  type: 4
+  value: -0.3
+  maxStacks: 2
+  accentColor: {r: 0.62, g: 0.72, b: 1, a: 1}

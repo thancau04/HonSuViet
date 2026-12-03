@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c0339e0da91ed44eb42c914e8e03468, type: 3}
+  m_Name: Summon_Ga
+  m_EditorClassIdentifier: Assembly-CSharp::SummonSkillData
+  id: 1
+  relicName: "G\xE0 Ch\xEDn C\u1EF1a"
+  loreText: "Linh k\xEA ch\xEDn c\u1EF1a c\u1EA5t ti\u1EBFng g\xE1y g\u1ECDi b\xECnh
+    minh, \u0111\xE1nh th\u1EE9c linh kh\xED tr\u1EDDi \u0111\u1EA5t xua tan m\xE0n
+    n\u01B0\u1EDBc."
+  skillName: "G\xE0 Ch\xEDn C\u1EF1a Oanh K\xEDch"
+  skillDescription: "G\xE0 Ch\xEDn C\u1EF1a kh\xF4ng k\xEDch t\u1EA7m cao & tung
+    s\xF3ng \xE2m ph\xE1 \u0111\u1EA1n (1.5\xD7 s\xE1t th\u01B0\u01A1ng). H\u1ED3i
+    chi\xEAu 10s."
+  passiveDescription: "+15% Linh Kh\xED nh\u1EADn th\xEAm t\u1EEB m\u1ECDi ngu\u1ED3n"
+  icon: {fileID: 21300000, guid: 9c9bd227eb8aad748b2034b5d623dc26, type: 3}
+  accentColor: {r: 1, g: 0.82, b: 0.25, a: 1}
+  summonPrefab: {fileID: 8497013299190871135, guid: c499e2908d3d7ee4eb54db108a543f42,
+    type: 3}
+  baseCooldown: 10
+  damageMultiplier: 1.5
+  baseEnergyPerHit: 5
+  castLockTime: 0.08
+  castSfxId: summon_ga_crow
+  fallbackSfxId: special

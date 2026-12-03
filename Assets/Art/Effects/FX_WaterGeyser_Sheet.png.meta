@@ -1,0 +1,327 @@
+fileFormatVersion: 2
+guid: 2f2c0438a437a2b40a6c9db562c3979f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3839749911969483407
+    second: FX_WaterGeyser_Sheet_0
+  - first:
+      213: 1147294254787023508
+    second: FX_WaterGeyser_Sheet_1
+  - first:
+      213: 688996704615870544
+    second: FX_WaterGeyser_Sheet_2
+  - first:
+      213: 2427981756561871507
+    second: FX_WaterGeyser_Sheet_3
+  - first:
+      213: 437589541519958460
+    second: FX_WaterGeyser_Sheet_4
+  - first:
+      213: -5057456307685527511
+    second: FX_WaterGeyser_Sheet_5
+  - first:
+      213: -2301382747754440087
+    second: FX_WaterGeyser_Sheet_6
+  - first:
+      213: -5149894193510546803
+    second: FX_WaterGeyser_Sheet_7
+  - first:
+      213: -6744324640998646774
+    second: FX_WaterGeyser_Sheet_8
+  - first:
+      213: 4574873858482606431
+    second: FX_WaterGeyser_Sheet_9
+  - first:
+      213: -5860208185443424132
+    second: FX_WaterGeyser_Sheet_10
+  - first:
+      213: 4540612505678964853
+    second: FX_WaterGeyser_Sheet_11
+  - first:
+      213: 4683631178523513814
+    second: FX_WaterGeyser_Sheet_12
+  - first:
+      213: 7424168814456920875
+    second: FX_WaterGeyser_Sheet_13
+  - first:
+      213: -7479136117498962335
+    second: FX_WaterGeyser_Sheet_14
+  - first:
+      213: -2640262868705413804
+    second: FX_WaterGeyser_Sheet_15
+  - first:
+      213: 8998996300867537363
+    second: FX_WaterGeyser_Sheet_16
+  - first:
+      213: -2727772040919815856
+    second: FX_WaterGeyser_Sheet_17
+  - first:
+      213: -1089383910896216303
+    second: FX_WaterGeyser_Sheet_18
+  - first:
+      213: -1940313577117926168
+    second: FX_WaterGeyser_Sheet_19
+  - first:
+      213: 2247121283655872055
+    second: FX_WaterGeyser_Sheet_20
+  - first:
+      213: 1519364891369823520
+    second: FX_WaterGeyser_Sheet_21
+  - first:
+      213: -5169621243825545939
+    second: FX_WaterGeyser_Sheet_22
+  - first:
+      213: -6249680117647713877
+    second: FX_WaterGeyser_Sheet_23
+  - first:
+      213: 4689075002834188324
+    second: FX_WaterGeyser_Sheet_24
+  - first:
+      213: -2391121993016095804
+    second: FX_WaterGeyser_Sheet_25
+  - first:
+      213: -3215407654655571020
+    second: FX_WaterGeyser_Sheet_26
+  - first:
+      213: -2834995339964645949
+    second: FX_WaterGeyser_Sheet_27
+  - first:
+      213: 5400844735867407934
+    second: FX_WaterGeyser_Sheet_28
+  - first:
+      213: -2283201156033364036
+    second: FX_WaterGeyser_Sheet_29
+  - first:
+      213: 4437879441175779014
+    second: FX_WaterGeyser_Sheet_30
+  - first:
+      213: 5356597833079415031
+    second: FX_WaterGeyser_Sheet_31
+  - first:
+      213: 4064746984957642847
+    second: FX_WaterGeyser_Sheet_32
+  - first:
+      213: 1126441621068400466
+    second: FX_WaterGeyser_Sheet_33
+  - first:
+      213: -8037295637321386352
+    second: FX_WaterGeyser_Sheet_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 320
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FX_WaterGeyser_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 788
+        height: 1096
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b50f5353a6bfec4cb0dea43450e7f9c
+      internalID: 200369516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_WaterGeyser_1
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 0
+        width: 788
+        height: 1096
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7b42bd61741bf845bfa36364283d24f
+      internalID: -1043353155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_WaterGeyser_2
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 0
+        width: 788
+        height: 1096
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddba2f1628aa2c14ebd645048463e3af
+      internalID: -1742285819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_WaterGeyser_3
+      rect:
+        serializedVersion: 2
+        x: 2364
+        y: 0
+        width: 788
+        height: 1096
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c5ffef7341725a458f41b2dac858844
+      internalID: -20754601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5d04fa10fe3a3464b94836732f0afa83
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FX_WaterGeyser_0: 200369516
+      FX_WaterGeyser_1: -1043353155
+      FX_WaterGeyser_2: -1742285819
+      FX_WaterGeyser_3: -20754601
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

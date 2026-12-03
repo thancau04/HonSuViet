@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40815e566340f72488a52740011f677f, type: 3}
+  m_Name: StoryFlowConfig
+  m_EditorClassIdentifier: Assembly-CSharp::StoryFlowConfig
+  enableIntroStory: 1
+  enableEndingStory: 1
+  introSceneName: IntroStory
+  endingSceneName: EndingPhongChau
+  introSlides:
+  - {fileID: 11400000, guid: e538d5ea5943d5b469ea1f235f4a9bb1, type: 2}
+  - {fileID: 11400000, guid: d3f0bfe1781f19b469b5c2c95fa902f1, type: 2}
+  - {fileID: 11400000, guid: c7a240d22c34720499e8d29009fb6ebf, type: 2}
+  endingSlides: []

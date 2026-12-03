@@ -1,0 +1,419 @@
+fileFormatVersion: 2
+guid: 005559334b7dbfb42a24749d91819164
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8242908045350943339
+    second: FX_DoiNui_Sheet_0
+  - first:
+      213: 1353665365341683006
+    second: FX_DoiNui_Sheet_1
+  - first:
+      213: -5100317465963124253
+    second: FX_DoiNui_Sheet_2
+  - first:
+      213: -2345984456406937789
+    second: FX_DoiNui_Sheet_3
+  - first:
+      213: -586531610201693231
+    second: FX_DoiNui_Sheet_4
+  - first:
+      213: -8305017457598910140
+    second: FX_DoiNui_Sheet_5
+  - first:
+      213: 3017826219987071790
+    second: FX_DoiNui_Sheet_6
+  - first:
+      213: -8270181862363305472
+    second: FX_DoiNui_Sheet_7
+  - first:
+      213: -7168548520350395635
+    second: FX_DoiNui_Sheet_8
+  - first:
+      213: -3611870189346479254
+    second: FX_DoiNui_Sheet_9
+  - first:
+      213: -4859198019897687690
+    second: FX_DoiNui_Sheet_10
+  - first:
+      213: -8356861484797431552
+    second: FX_DoiNui_Sheet_11
+  - first:
+      213: 5771136338579272319
+    second: FX_DoiNui_Sheet_12
+  - first:
+      213: -4002586866302639117
+    second: FX_DoiNui_Sheet_13
+  - first:
+      213: -2042207248470723410
+    second: FX_DoiNui_Sheet_14
+  - first:
+      213: 920789838320568662
+    second: FX_DoiNui_Sheet_15
+  - first:
+      213: -2132202485816176753
+    second: FX_DoiNui_Sheet_16
+  - first:
+      213: 4510014172505886684
+    second: FX_DoiNui_Sheet_17
+  - first:
+      213: 7229492423788526070
+    second: FX_DoiNui_Sheet_18
+  - first:
+      213: 3080215631853403051
+    second: FX_DoiNui_Sheet_19
+  - first:
+      213: 1410133477270739694
+    second: FX_DoiNui_Sheet_20
+  - first:
+      213: -419157640216633806
+    second: FX_DoiNui_Sheet_21
+  - first:
+      213: 7937411190206873010
+    second: FX_DoiNui_Sheet_22
+  - first:
+      213: -8520858271712857463
+    second: FX_DoiNui_Sheet_23
+  - first:
+      213: 6267126769397202783
+    second: FX_DoiNui_Sheet_24
+  - first:
+      213: 458842488315220350
+    second: FX_DoiNui_Sheet_25
+  - first:
+      213: -2608286780285212525
+    second: FX_DoiNui_Sheet_26
+  - first:
+      213: 4928905290983426634
+    second: FX_DoiNui_Sheet_27
+  - first:
+      213: 3344755228502318850
+    second: FX_DoiNui_Sheet_28
+  - first:
+      213: 5995741583359114787
+    second: FX_DoiNui_Sheet_29
+  - first:
+      213: 6137945589181690709
+    second: FX_DoiNui_Sheet_30
+  - first:
+      213: -1564795442900049157
+    second: FX_DoiNui_Sheet_31
+  - first:
+      213: -5527073182310062425
+    second: FX_DoiNui_Sheet_32
+  - first:
+      213: -7595735895181063536
+    second: FX_DoiNui_Sheet_33
+  - first:
+      213: 2744559715248191357
+    second: FX_DoiNui_Sheet_34
+  - first:
+      213: -5757389061397346789
+    second: FX_DoiNui_Sheet_35
+  - first:
+      213: 7181310720846091044
+    second: FX_DoiNui_Sheet_36
+  - first:
+      213: 1258026508409154165
+    second: FX_DoiNui_Sheet_37
+  - first:
+      213: 7269404226606990128
+    second: FX_DoiNui_Sheet_38
+  - first:
+      213: 5138862406194542283
+    second: FX_DoiNui_Sheet_39
+  - first:
+      213: 6692690519845579551
+    second: FX_DoiNui_Sheet_40
+  - first:
+      213: -127465336813578020
+    second: FX_DoiNui_Sheet_41
+  - first:
+      213: 962595601947673359
+    second: FX_DoiNui_Sheet_42
+  - first:
+      213: 2512485501237553663
+    second: FX_DoiNui_Sheet_43
+  - first:
+      213: -5265525066247721521
+    second: FX_DoiNui_Sheet_44
+  - first:
+      213: 6227258950516460673
+    second: FX_DoiNui_Sheet_45
+  - first:
+      213: -3016555405617291690
+    second: FX_DoiNui_Sheet_46
+  - first:
+      213: 2312086181680237572
+    second: FX_DoiNui_Sheet_47
+  - first:
+      213: 736079067601409259
+    second: FX_DoiNui_Sheet_48
+  - first:
+      213: -36281621648033954
+    second: FX_DoiNui_Sheet_49
+  - first:
+      213: 6546532358020078779
+    second: FX_DoiNui_Sheet_50
+  - first:
+      213: 5689040583996679721
+    second: FX_DoiNui_Sheet_51
+  - first:
+      213: -7696132023222223385
+    second: FX_DoiNui_Sheet_52
+  - first:
+      213: -7188005325700168626
+    second: FX_DoiNui_Sheet_53
+  - first:
+      213: 373959208494927667
+    second: FX_DoiNui_Sheet_54
+  - first:
+      213: -136599562278701467
+    second: FX_DoiNui_Sheet_55
+  - first:
+      213: -5535900417243053305
+    second: FX_DoiNui_Sheet_56
+  - first:
+      213: -2064724604058489346
+    second: FX_DoiNui_Sheet_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 260
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FX_DoiNui_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 640
+        height: 1200
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e37a6208333e61546a88cc85574e030a
+      internalID: -674733762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_DoiNui_1
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 640
+        height: 1200
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12acabe92a19e4a48b8082bb69aa21d4
+      internalID: -1426470615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_DoiNui_2
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 640
+        height: 1200
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11c1ca9a1a9182844be43d00cf649dcd
+      internalID: -1504255004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_DoiNui_3
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 640
+        height: 1200
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8136bd30f75c4b4eb7a42f31b1bdb3b
+      internalID: 1456416725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_DoiNui_4
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 640
+        height: 1200
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbddc8b7dabeb37478077130f10eb300
+      internalID: -1463591491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: df38bddafa09a934f98241ba1e3c8bf9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FX_DoiNui_0: -674733762
+      FX_DoiNui_1: -1426470615
+      FX_DoiNui_2: -1504255004
+      FX_DoiNui_3: 1456416725
+      FX_DoiNui_4: -1463591491
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

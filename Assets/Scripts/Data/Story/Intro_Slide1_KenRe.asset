@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3eed0463b60c21d4d81797261c0aa236, type: 3}
+  m_Name: Intro_Slide1_KenRe
+  m_EditorClassIdentifier: Assembly-CSharp::StorySlideData
+  illustration: {fileID: 21300000, guid: 473350e1262e67448a3543df576f198a, type: 3}
+  speakerName: "Vua H\xF9ng th\u1EE9 XVIII"
+  dialogueText: "M\u1ECB N\u01B0\u01A1ng t\xE0i s\u1EAFc v\u1EB9n to\xE0n, nay hai
+    b\u1EADc k\u1EF3 t\xE0i S\u01A1n Tinh \u2013 Th\u1EE7y Tinh \u0111\u1EC1u ngang
+    s\u1EE9c ngang t\xE0i, qu\u1EA3 nh\xE2n th\u1EADt kh\xF3 ph\xE2n \u0111\u1ECBnh."
+  bgmId: music_menu
+  sfxId: 

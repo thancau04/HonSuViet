@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e4ff772d14bc45498bccf9615c2dd45, type: 3}
+  m_Name: TomBinhData
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  displayName: "T\xF4m Binh"
+  maxHealth: 30
+  armor: 0
+  moveSpeed: 3.5
+  damage: 8
+  aggroRange: 12
+  attackRange: 1.8
+  idleTime: 0.5
+  cooldown: 1.2
+  hurtStun: 0.18
+  interruptibleDuringAttack: 1
+  telegraphTime: 0.4
+  lungeSpeed: 9
+  lungeDuration: 0.25
+  hitActiveTime: 0.1
+  hitboxSize: {x: 1.2, y: 1}
+  hitboxOffset: {x: 0.6, y: 0}
+  knockbackForce: 5
+  preferredRangeMin: 5
+  preferredRangeMax: 7
+  retreatRange: 4
+  projectileSpeed: 10

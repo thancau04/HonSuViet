@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35c467068e0f4944f8d5974a1c6be276, type: 3}
+  m_Name: Upg_HealOnClear
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  id: suoi_nguon_than_tien
+  displayName: "Su\u1ED1i Ngu\u1ED3n Th\u1EA7n Ti\xEAn"
+  description: "H\u1ED3i +25 M\xE1u sau m\u1ED7i khu v\u1EF1c chi\u1EBFn \u0111\u1EA5u"
+  icon: {fileID: 21300000, guid: c326197de75e94d498daf4e8f939ec7a, type: 3}
+  type: 7
+  value: 25
+  maxStacks: 3
+  accentColor: {r: 0.42, g: 0.92, b: 0.72, a: 1}

@@ -1,0 +1,255 @@
+fileFormatVersion: 2
+guid: 979cc1a173b94d2baf1fcb8408113cf4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -260172211803880596
+    second: Platform_Crumble_Sheet_0
+  - first:
+      213: -5604176444465239475
+    second: Platform_Crumble_Sheet_1
+  - first:
+      213: -259528801011208189
+    second: Platform_Crumble_Sheet_2
+  - first:
+      213: -6191020217693801903
+    second: Platform_Crumble_Sheet_3
+  - first:
+      213: -42270002627972691
+    second: Platform_Crumble_Sheet_4
+  - first:
+      213: -13776336256723361
+    second: Platform_Crumble_Sheet_5
+  - first:
+      213: -7033326858455526952
+    second: Platform_Crumble_Sheet_6
+  - first:
+      213: -6075018454030175241
+    second: Platform_Crumble_Sheet_7
+  - first:
+      213: 8267895572674117761
+    second: Platform_Crumble_Sheet_8
+  - first:
+      213: -2307928388440051603
+    second: Platform_Crumble_Sheet_9
+  - first:
+      213: 8023211792342862978
+    second: Platform_Crumble_Sheet_10
+  - first:
+      213: -2287695455579167088
+    second: Platform_Crumble_Sheet_11
+  - first:
+      213: 6870711506912495723
+    second: Platform_Crumble_Sheet_12
+  - first:
+      213: -6458834114547823616
+    second: Platform_Crumble_Sheet_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 288
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Platform_Crumble_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 920
+        height: 700
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72232781e6d4d104db87119aea3d50bc
+      internalID: 204993560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Crumble_1
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 0
+        width: 920
+        height: 700
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b04882c658e013c4792360d36cb3e909
+      internalID: -259319443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Crumble_2
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 0
+        width: 920
+        height: 700
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 149f154ddf2bcc745a73d3e7b667f9e1
+      internalID: -2113075277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 61582f1d6103a824eae9d649cf2b24c6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Platform_Crumble_0: 204993560
+      Platform_Crumble_1: -259319443
+      Platform_Crumble_2: -2113075277
+      Platform_Crumble_Sheet_0: -260172211803880596
+      Platform_Crumble_Sheet_1: -5604176444465239475
+      Platform_Crumble_Sheet_10: 8023211792342862978
+      Platform_Crumble_Sheet_11: -2287695455579167088
+      Platform_Crumble_Sheet_12: 6870711506912495723
+      Platform_Crumble_Sheet_13: -6458834114547823616
+      Platform_Crumble_Sheet_2: -259528801011208189
+      Platform_Crumble_Sheet_3: -6191020217693801903
+      Platform_Crumble_Sheet_4: -42270002627972691
+      Platform_Crumble_Sheet_5: -13776336256723361
+      Platform_Crumble_Sheet_6: -7033326858455526952
+      Platform_Crumble_Sheet_7: -6075018454030175241
+      Platform_Crumble_Sheet_8: 8267895572674117761
+      Platform_Crumble_Sheet_9: -2307928388440051603
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

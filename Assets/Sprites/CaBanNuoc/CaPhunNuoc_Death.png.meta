@@ -1,0 +1,389 @@
+fileFormatVersion: 2
+guid: b91f1cedcb0bae44884a43d92a3b80c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -936783461969278502
+    second: CaPhunNuoc_Death_0
+  - first:
+      213: 1461545288415162640
+    second: CaPhunNuoc_Death_1
+  - first:
+      213: 8963217653262426840
+    second: CaPhunNuoc_Death_2
+  - first:
+      213: -9054795790781090638
+    second: CaPhunNuoc_Death_3
+  - first:
+      213: -9189804084678627347
+    second: CaPhunNuoc_Death_4
+  - first:
+      213: 6797009970464808588
+    second: CaPhunNuoc_Death_5
+  - first:
+      213: -4852036006579007734
+    second: CaPhunNuoc_Death_6
+  - first:
+      213: 2140473323003592905
+    second: CaPhunNuoc_Death_7
+  - first:
+      213: -3271875954625298184
+    second: CaPhunNuoc_Death_8
+  - first:
+      213: 5909222401040931875
+    second: CaPhunNuoc_Death_9
+  - first:
+      213: 5759985487908658044
+    second: CaPhunNuoc_Death_10
+  - first:
+      213: 4090694606239044862
+    second: CaPhunNuoc_Death_11
+  - first:
+      213: -4291787204148270596
+    second: CaPhunNuoc_Death_12
+  - first:
+      213: -2014696930571008099
+    second: CaPhunNuoc_Death_13
+  - first:
+      213: -6084292053835077009
+    second: CaPhunNuoc_Death_14
+  - first:
+      213: 6289825461573033256
+    second: CaPhunNuoc_Death_15
+  - first:
+      213: -3190337651282310432
+    second: CaPhunNuoc_Death_16
+  - first:
+      213: 2738233998420799911
+    second: CaPhunNuoc_Death_17
+  - first:
+      213: 3192717449924845966
+    second: CaPhunNuoc_Death_18
+  - first:
+      213: -6551830096298145736
+    second: CaPhunNuoc_Death_19
+  - first:
+      213: 8484630251389244425
+    second: CaPhunNuoc_Death_20
+  - first:
+      213: -7002528880105920751
+    second: CaPhunNuoc_Death_21
+  - first:
+      213: 4554144051733836917
+    second: CaPhunNuoc_Death_22
+  - first:
+      213: 2669300206781661852
+    second: CaPhunNuoc_Death_23
+  - first:
+      213: 995775320869850512
+    second: CaPhunNuoc_Death_24
+  - first:
+      213: 3371598177725663697
+    second: CaPhunNuoc_Death_25
+  - first:
+      213: 2190576494004937871
+    second: CaPhunNuoc_Death_26
+  - first:
+      213: 942743478171611585
+    second: CaPhunNuoc_Death_27
+  - first:
+      213: -2672831535754588378
+    second: CaPhunNuoc_Death_28
+  - first:
+      213: -2446763118997679591
+    second: CaPhunNuoc_Death_29
+  - first:
+      213: 4274451508109915995
+    second: CaPhunNuoc_Death_30
+  - first:
+      213: -4720760536003275435
+    second: CaPhunNuoc_Death_31
+  - first:
+      213: 1457965756052795021
+    second: CaPhunNuoc_Death_32
+  - first:
+      213: -4556261924163820193
+    second: CaPhunNuoc_Death_33
+  - first:
+      213: -5156491529336332942
+    second: CaPhunNuoc_Death_34
+  - first:
+      213: 3792120562211431209
+    second: CaPhunNuoc_Death_35
+  - first:
+      213: -3437712879241929851
+    second: CaPhunNuoc_Death_36
+  - first:
+      213: 3320413420736992463
+    second: CaPhunNuoc_Death_37
+  - first:
+      213: 2247780629449388860
+    second: CaPhunNuoc_Death_38
+  - first:
+      213: -3710955647183243738
+    second: CaPhunNuoc_Death_39
+  - first:
+      213: -1080435000310600056
+    second: CaPhunNuoc_Death_40
+  - first:
+      213: -5527026224794400979
+    second: CaPhunNuoc_Death_41
+  - first:
+      213: -4515407340987458952
+    second: CaPhunNuoc_Death_42
+  - first:
+      213: -781513281942182075
+    second: CaPhunNuoc_Death_43
+  - first:
+      213: -5098309856868100543
+    second: CaPhunNuoc_Death_44
+  - first:
+      213: 8000636357625967764
+    second: CaPhunNuoc_Death_45
+  - first:
+      213: -5393391135433177712
+    second: CaPhunNuoc_Death_46
+  - first:
+      213: -3405521360930159509
+    second: CaPhunNuoc_Death_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 640
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CaPhunNuoc_Death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1088
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08455882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5927eeca1dbaef14a8870e300cedb24d
+      internalID: -936783461969278502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaPhunNuoc_Death_1
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1088
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08455882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2791a2273b53e4cb1da8ab81d8cd72
+      internalID: 1461545288415162640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaPhunNuoc_Death_2
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1088
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08455882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ddd7736ca0de4742a212d8e88de5830
+      internalID: 8963217653262426840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaPhunNuoc_Death_3
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1088
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08455882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df0212de5559e934c8a84e1f85f45add
+      internalID: -9054795790781090638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaPhunNuoc_Death_4
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 0
+        width: 1024
+        height: 1088
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08455882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0e6326db9f73fd4e89df7a7785761ba
+      internalID: -9189804084678627347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 21d21557b98113f40aeae792e1ec51f6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CaPhunNuoc_Death_0: -936783461969278502
+      CaPhunNuoc_Death_1: 1461545288415162640
+      CaPhunNuoc_Death_2: 8963217653262426840
+      CaPhunNuoc_Death_3: -9054795790781090638
+      CaPhunNuoc_Death_4: -9189804084678627347
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

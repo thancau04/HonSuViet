@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c0339e0da91ed44eb42c914e8e03468, type: 3}
+  m_Name: Summon_Ngua
+  m_EditorClassIdentifier: Assembly-CSharp::SummonSkillData
+  id: 2
+  relicName: "Ng\u1EF1a Ch\xEDn H\u1ED3ng Mao"
+  loreText: "Tu\u1EA5n m\xE3 ch\xEDn h\u1ED3ng mao phi n\u01B0\u1EDBc \u0111\u1EA1i
+    nh\u01B0 gi\xF3 cu\u1ED1n m\xE2y ng\xE0n, s\u1EB5n s\xE0ng c\xF9ng S\u01A1n Tinh
+    ti\u1EBFn cung Vua H\xF9ng."
+  skillName: "Ng\u1EF1a Ch\xEDn H\u1ED3ng Mao B\xE3o T\u1ED1c"
+  skillDescription: "Tu\u1EA5n m\xE3 l\u01B0\u1EDBt gi\xF3 xung k\xEDch (1.35\xD7
+    s\xE1t th\u01B0\u01A1ng) v\xE0 ban t\u1ED1c \u0111\u1ED9 chi\u1EBFn \u0111\u1EA5u
+    cho S\u01A1n Tinh. H\u1ED3i chi\xEAu 11s."
+  passiveDescription: "+8% T\u1ED1c \u0111\u1ED9 di chuy\u1EC3n n\u1EC1n"
+  icon: {fileID: 21300000, guid: a77e78db8a8921f4f87315e03ff3622f, type: 3}
+  accentColor: {r: 1, g: 0.42, b: 0.29, a: 1}
+  summonPrefab: {fileID: 6220711505671413264, guid: 7551befc510f9e0498824f384ee9e74a,
+    type: 3}
+  baseCooldown: 11
+  damageMultiplier: 1.35
+  baseEnergyPerHit: 4
+  castLockTime: 0.08
+  castSfxId: summon_ngua_neigh
+  fallbackSfxId: player_dash

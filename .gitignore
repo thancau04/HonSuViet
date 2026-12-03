@@ -112,3 +112,14 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Verification artifacts, temporary agent scripts & Windows executables
+_verify_*/
+_preview_*.png
+Assets/AgentScripts/
+Assets/AgentScripts.meta
+AgentScripts/
+*.exe
+__pycache__/
+*.pyc
+

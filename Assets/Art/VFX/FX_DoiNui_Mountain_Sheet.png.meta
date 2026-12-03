@@ -1,0 +1,335 @@
+fileFormatVersion: 2
+guid: 4a99b2d5f76553b449e8c87f4dcb4fec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7413722874909005060
+    second: FX_DoiNui_Mountain_Sheet_0
+  - first:
+      213: 3774379742350723530
+    second: FX_DoiNui_Mountain_Sheet_1
+  - first:
+      213: -2574227880217038990
+    second: FX_DoiNui_Mountain_Sheet_2
+  - first:
+      213: 2415329277270866068
+    second: FX_DoiNui_Mountain_Sheet_3
+  - first:
+      213: -1018968720854812650
+    second: FX_DoiNui_Mountain_Sheet_4
+  - first:
+      213: -8751925808565290178
+    second: FX_DoiNui_Mountain_Sheet_5
+  - first:
+      213: 7373956726261744404
+    second: FX_DoiNui_Mountain_Sheet_6
+  - first:
+      213: -3499150174685188260
+    second: FX_DoiNui_Mountain_Sheet_7
+  - first:
+      213: 7673225656881969116
+    second: FX_DoiNui_Mountain_Sheet_8
+  - first:
+      213: 7809172864865823193
+    second: FX_DoiNui_Mountain_Sheet_9
+  - first:
+      213: -1909601529486698104
+    second: FX_DoiNui_Mountain_Sheet_10
+  - first:
+      213: -5204619388630744533
+    second: FX_DoiNui_Mountain_Sheet_11
+  - first:
+      213: 1805946932949712735
+    second: FX_DoiNui_Mountain_Sheet_12
+  - first:
+      213: -595009781162252632
+    second: FX_DoiNui_Mountain_Sheet_13
+  - first:
+      213: -3700264046075100681
+    second: FX_DoiNui_Mountain_Sheet_14
+  - first:
+      213: 2763490842927115656
+    second: FX_DoiNui_Mountain_Sheet_15
+  - first:
+      213: -3163589814212822941
+    second: FX_DoiNui_Mountain_Sheet_16
+  - first:
+      213: 9112060782367495650
+    second: FX_DoiNui_Mountain_Sheet_17
+  - first:
+      213: -166131139145901133
+    second: FX_DoiNui_Mountain_Sheet_18
+  - first:
+      213: -5669380598242804805
+    second: FX_DoiNui_Mountain_Sheet_19
+  - first:
+      213: -7192125898836394604
+    second: FX_DoiNui_Mountain_Sheet_20
+  - first:
+      213: -9136427909470385194
+    second: FX_DoiNui_Mountain_Sheet_21
+  - first:
+      213: 4499781956885317100
+    second: FX_DoiNui_Mountain_Sheet_22
+  - first:
+      213: 5038836822146876438
+    second: FX_DoiNui_Mountain_Sheet_23
+  - first:
+      213: 2895680493099344654
+    second: FX_DoiNui_Mountain_Sheet_24
+  - first:
+      213: 3518768150757048946
+    second: FX_DoiNui_Mountain_Sheet_25
+  - first:
+      213: -7797186875880730842
+    second: FX_DoiNui_Mountain_Sheet_26
+  - first:
+      213: 4381710478408965228
+    second: FX_DoiNui_Mountain_Sheet_27
+  - first:
+      213: -8543595995021592740
+    second: FX_DoiNui_Mountain_Sheet_28
+  - first:
+      213: 3113154110762428656
+    second: FX_DoiNui_Mountain_Sheet_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 270
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FX_DoiNui_Mountain_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 680
+        height: 1200
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c108bf696531f084cbffb5e78154c220
+      internalID: 2017537006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_DoiNui_Mountain_1
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 680
+        height: 1200
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 757b887b87a7d2349975256d9649937f
+      internalID: 118341631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_DoiNui_Mountain_2
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 680
+        height: 1200
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6161ce490c76044fb15e41a9bde616b
+      internalID: -437345052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_DoiNui_Mountain_3
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 0
+        width: 680
+        height: 1200
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bb4bf143b5afb341b4cc05a14921e84
+      internalID: -80187678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_DoiNui_Mountain_4
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 0
+        width: 680
+        height: 1200
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: add8ce27cf30068498917c448cf7aa0e
+      internalID: -1414416037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65b94e2efa375d04d8e69794f50002a1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FX_DoiNui_Mountain_0: 2017537006
+      FX_DoiNui_Mountain_1: 118341631
+      FX_DoiNui_Mountain_2: -437345052
+      FX_DoiNui_Mountain_3: -80187678
+      FX_DoiNui_Mountain_4: -1414416037
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

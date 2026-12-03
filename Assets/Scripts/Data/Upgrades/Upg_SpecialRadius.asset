@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35c467068e0f4944f8d5974a1c6be276, type: 3}
+  m_Name: Upg_SpecialRadius
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  id: nui_cao_rong_lon
+  displayName: "N\xFAi Cao R\u1ED9ng L\u1EDBn"
+  description: "T\u0103ng k\xEDch th\u01B0\u1EDBc kh\u1ED1i n\xFAi D\u1EDDi N\xFAi
+    & v\xF9ng ph\u1EA3n \u0111\u1EA1n (K)"
+  icon: {fileID: 21300000, guid: 3c2850b3a1be56a49aab43d844fe8063, type: 3}
+  type: 6
+  value: 1.5
+  maxStacks: 2
+  accentColor: {r: 0.92, g: 0.68, b: 0.24, a: 1}

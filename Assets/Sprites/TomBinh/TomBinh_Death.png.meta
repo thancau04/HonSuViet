@@ -1,0 +1,347 @@
+fileFormatVersion: 2
+guid: b651620084c0b284fb41f892987af0b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5125296446368023536
+    second: TomBinh_Death_0
+  - first:
+      213: 1780116992277462181
+    second: TomBinh_Death_1
+  - first:
+      213: -3367133688968774689
+    second: TomBinh_Death_2
+  - first:
+      213: -1696138164920662044
+    second: TomBinh_Death_3
+  - first:
+      213: 3412557600969697652
+    second: TomBinh_Death_4
+  - first:
+      213: -6080408276736827078
+    second: TomBinh_Death_5
+  - first:
+      213: 3350994210222653161
+    second: TomBinh_Death_6
+  - first:
+      213: 4916563780217126871
+    second: TomBinh_Death_7
+  - first:
+      213: 2000608786656783663
+    second: TomBinh_Death_8
+  - first:
+      213: -4064400953948935372
+    second: TomBinh_Death_9
+  - first:
+      213: 6937673695633894940
+    second: TomBinh_Death_10
+  - first:
+      213: -2400355513214571921
+    second: TomBinh_Death_11
+  - first:
+      213: -4789210202112350084
+    second: TomBinh_Death_12
+  - first:
+      213: -6797177461500803476
+    second: TomBinh_Death_13
+  - first:
+      213: -4458003457151249628
+    second: TomBinh_Death_14
+  - first:
+      213: 6373616082898826049
+    second: TomBinh_Death_15
+  - first:
+      213: 7557745534900752370
+    second: TomBinh_Death_16
+  - first:
+      213: 6585540078044150173
+    second: TomBinh_Death_17
+  - first:
+      213: 5472063616734974486
+    second: TomBinh_Death_18
+  - first:
+      213: -8673142094177020460
+    second: TomBinh_Death_19
+  - first:
+      213: 4940373254183570413
+    second: TomBinh_Death_20
+  - first:
+      213: 3067384725687804823
+    second: TomBinh_Death_21
+  - first:
+      213: -8097388530409741242
+    second: TomBinh_Death_22
+  - first:
+      213: 3334224217208817039
+    second: TomBinh_Death_23
+  - first:
+      213: 4677379071903188918
+    second: TomBinh_Death_24
+  - first:
+      213: -1747615120602718030
+    second: TomBinh_Death_25
+  - first:
+      213: -727685646465878500
+    second: TomBinh_Death_26
+  - first:
+      213: 688472399599459865
+    second: TomBinh_Death_27
+  - first:
+      213: -6364123537749794248
+    second: TomBinh_Death_28
+  - first:
+      213: -6429201255766199549
+    second: TomBinh_Death_29
+  - first:
+      213: 5094910231968411783
+    second: TomBinh_Death_30
+  - first:
+      213: -367940479339293610
+    second: TomBinh_Death_31
+  - first:
+      213: 2124728859017552849
+    second: TomBinh_Death_32
+  - first:
+      213: -5055728109575733196
+    second: TomBinh_Death_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 600
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TomBinh_Death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1088
+        height: 1248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c79a9790a4fd8b0800000000000000
+      internalID: -5125296446368023536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TomBinh_Death_1
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 1088
+        height: 1248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5acb55719fe34b810800000000000000
+      internalID: 1780116992277462181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TomBinh_Death_2
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 0
+        width: 1088
+        height: 1248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbf3cdefb98541d0800000000000000
+      internalID: -3367133688968774689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TomBinh_Death_3
+      rect:
+        serializedVersion: 2
+        x: 3264
+        y: 0
+        width: 1088
+        height: 1248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7cbe5535b1678e0800000000000000
+      internalID: -1696138164920662044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TomBinh_Death_4
+      rect:
+        serializedVersion: 2
+        x: 4352
+        y: 0
+        width: 1088
+        height: 1248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479ab5dbe07db5f20800000000000000
+      internalID: 3412557600969697652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9d1ea3de9200d8f43acf52473c39cdc3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TomBinh_Death_0: -5125296446368023536
+      TomBinh_Death_1: 1780116992277462181
+      TomBinh_Death_2: -3367133688968774689
+      TomBinh_Death_3: -1696138164920662044
+      TomBinh_Death_4: 3412557600969697652
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,422 @@
+fileFormatVersion: 2
+guid: 35990ed47dc7df9418bfd41da75c734b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3808562099879963238
+    second: CuaTuong_Death_0
+  - first:
+      213: 6511628778238162626
+    second: CuaTuong_Death_1
+  - first:
+      213: 17770365241742888
+    second: CuaTuong_Death_2
+  - first:
+      213: 3714777479846664994
+    second: CuaTuong_Death_3
+  - first:
+      213: -2157366997132608497
+    second: CuaTuong_Death_4
+  - first:
+      213: -3973066201087334595
+    second: CuaTuong_Death_5
+  - first:
+      213: -6533928548587833073
+    second: CuaTuong_Death_6
+  - first:
+      213: 1460794579036796517
+    second: CuaTuong_Death_7
+  - first:
+      213: -2578810614626474204
+    second: CuaTuong_Death_8
+  - first:
+      213: -6426519542532718551
+    second: CuaTuong_Death_9
+  - first:
+      213: 2691922577562078356
+    second: CuaTuong_Death_10
+  - first:
+      213: 5973084043102310366
+    second: CuaTuong_Death_11
+  - first:
+      213: -2232760048934197751
+    second: CuaTuong_Death_12
+  - first:
+      213: -674259942418078558
+    second: CuaTuong_Death_13
+  - first:
+      213: -5716481126848093708
+    second: CuaTuong_Death_14
+  - first:
+      213: 4837862275291155003
+    second: CuaTuong_Death_15
+  - first:
+      213: -3746496710114623145
+    second: CuaTuong_Death_16
+  - first:
+      213: 7364655876711089831
+    second: CuaTuong_Death_17
+  - first:
+      213: 88084444165092155
+    second: CuaTuong_Death_18
+  - first:
+      213: 7957054081426968037
+    second: CuaTuong_Death_19
+  - first:
+      213: 1943010621297305219
+    second: CuaTuong_Death_20
+  - first:
+      213: 4225128443385266241
+    second: CuaTuong_Death_21
+  - first:
+      213: -6644939163905934834
+    second: CuaTuong_Death_22
+  - first:
+      213: -1477629110405592833
+    second: CuaTuong_Death_23
+  - first:
+      213: -21029464939957515
+    second: CuaTuong_Death_24
+  - first:
+      213: 7021250834597388984
+    second: CuaTuong_Death_25
+  - first:
+      213: 6196286829500459090
+    second: CuaTuong_Death_26
+  - first:
+      213: 3937775951914107069
+    second: CuaTuong_Death_27
+  - first:
+      213: 8657319031009440855
+    second: CuaTuong_Death_28
+  - first:
+      213: 8127476902949575341
+    second: CuaTuong_Death_29
+  - first:
+      213: -2919609489372201975
+    second: CuaTuong_Death_30
+  - first:
+      213: -5461074224045527456
+    second: CuaTuong_Death_31
+  - first:
+      213: 5102524338643412898
+    second: CuaTuong_Death_32
+  - first:
+      213: -5672439568250128090
+    second: CuaTuong_Death_33
+  - first:
+      213: -8062568927094677143
+    second: CuaTuong_Death_34
+  - first:
+      213: -1638969340103507726
+    second: CuaTuong_Death_35
+  - first:
+      213: -4284714657121812564
+    second: CuaTuong_Death_36
+  - first:
+      213: 7634225262865082276
+    second: CuaTuong_Death_37
+  - first:
+      213: -7633449953322674087
+    second: CuaTuong_Death_38
+  - first:
+      213: -4171002197566410263
+    second: CuaTuong_Death_39
+  - first:
+      213: 2907709568946601315
+    second: CuaTuong_Death_40
+  - first:
+      213: 3837662296369446334
+    second: CuaTuong_Death_41
+  - first:
+      213: -1404324133933236991
+    second: CuaTuong_Death_42
+  - first:
+      213: 8674381000812639617
+    second: CuaTuong_Death_43
+  - first:
+      213: -2797465702533647521
+    second: CuaTuong_Death_44
+  - first:
+      213: 3356793267250145097
+    second: CuaTuong_Death_45
+  - first:
+      213: -5152598912678890577
+    second: CuaTuong_Death_46
+  - first:
+      213: -1181390715576799101
+    second: CuaTuong_Death_47
+  - first:
+      213: 4039344836119372446
+    second: CuaTuong_Death_48
+  - first:
+      213: -7260616190980723089
+    second: CuaTuong_Death_49
+  - first:
+      213: 5914621286780864072
+    second: CuaTuong_Death_50
+  - first:
+      213: -3591836229935768608
+    second: CuaTuong_Death_51
+  - first:
+      213: 9196443895205616879
+    second: CuaTuong_Death_52
+  - first:
+      213: 3535316821241620336
+    second: CuaTuong_Death_53
+  - first:
+      213: 6416110146853210021
+    second: CuaTuong_Death_54
+  - first:
+      213: 2600895003585897796
+    second: CuaTuong_Death_55
+  - first:
+      213: 1830104313192125324
+    second: CuaTuong_Death_56
+  - first:
+      213: -2846910235488456346
+    second: CuaTuong_Death_57
+  - first:
+      213: -6687019398550677708
+    second: CuaTuong_Death_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 440
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CuaTuong_Death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1152
+        height: 1536
+      alignment: 9
+      pivot: {x: 0.5, y: 0.059895832}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e44b704ad458c734a8a601583221d422
+      internalID: -3808562099879963238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CuaTuong_Death_1
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 1152
+        height: 1536
+      alignment: 9
+      pivot: {x: 0.5, y: 0.059895832}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d97ab8a43eeb7374c8a7f5bda5b84c90
+      internalID: 6511628778238162626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CuaTuong_Death_2
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 1152
+        height: 1536
+      alignment: 9
+      pivot: {x: 0.5, y: 0.059895832}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5b31ea6323d9d142aff386b075468a5
+      internalID: 17770365241742888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CuaTuong_Death_3
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 0
+        width: 1152
+        height: 1536
+      alignment: 9
+      pivot: {x: 0.5, y: 0.059895832}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c7df53c926789647acd7c50d16fd8a9
+      internalID: 3714777479846664994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CuaTuong_Death_4
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 0
+        width: 1152
+        height: 1536
+      alignment: 9
+      pivot: {x: 0.5, y: 0.059895832}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5a8d277758fb3240b72fe2b73e3d609
+      internalID: -2157366997132608497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7f0116fe044cc174ea24d6d25260b359
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CuaTuong_Death_0: -3808562099879963238
+      CuaTuong_Death_1: 6511628778238162626
+      CuaTuong_Death_2: 17770365241742888
+      CuaTuong_Death_3: 3714777479846664994
+      CuaTuong_Death_4: -2157366997132608497
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

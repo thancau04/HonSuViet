@@ -1,0 +1,314 @@
+fileFormatVersion: 2
+guid: baa28539c0f5150468a137f000f72e13
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1350350543038863367
+    second: FX_ArenaBarrier_Sheet_0
+  - first:
+      213: 3014021326686410264
+    second: FX_ArenaBarrier_Sheet_1
+  - first:
+      213: -1854521205248231205
+    second: FX_ArenaBarrier_Sheet_2
+  - first:
+      213: -7274895210385529039
+    second: FX_ArenaBarrier_Sheet_3
+  - first:
+      213: 140942153544522799
+    second: FX_ArenaBarrier_Sheet_4
+  - first:
+      213: -489986070433129861
+    second: FX_ArenaBarrier_Sheet_5
+  - first:
+      213: 8557027932458543452
+    second: FX_ArenaBarrier_Sheet_6
+  - first:
+      213: 9020774761352676768
+    second: FX_ArenaBarrier_Sheet_7
+  - first:
+      213: 7496419287313593887
+    second: FX_ArenaBarrier_Sheet_8
+  - first:
+      213: -1498141274241258997
+    second: FX_ArenaBarrier_Sheet_9
+  - first:
+      213: 7152074689000281757
+    second: FX_ArenaBarrier_Sheet_10
+  - first:
+      213: 9019844104649672181
+    second: FX_ArenaBarrier_Sheet_11
+  - first:
+      213: -8874533650325908292
+    second: FX_ArenaBarrier_Sheet_12
+  - first:
+      213: -8018194170625581568
+    second: FX_ArenaBarrier_Sheet_13
+  - first:
+      213: -882329320184696633
+    second: FX_ArenaBarrier_Sheet_14
+  - first:
+      213: -2852611761539237474
+    second: FX_ArenaBarrier_Sheet_15
+  - first:
+      213: -5342951077076467316
+    second: FX_ArenaBarrier_Sheet_16
+  - first:
+      213: -8204777588329366624
+    second: FX_ArenaBarrier_Sheet_17
+  - first:
+      213: -8377597765493829113
+    second: FX_ArenaBarrier_Sheet_18
+  - first:
+      213: 6431235157784868129
+    second: FX_ArenaBarrier_Sheet_19
+  - first:
+      213: 602770256816618376
+    second: FX_ArenaBarrier_Sheet_20
+  - first:
+      213: -8367141151173142360
+    second: FX_ArenaBarrier_Sheet_21
+  - first:
+      213: 6483123328581163895
+    second: FX_ArenaBarrier_Sheet_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FX_ArenaBarrier_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 444
+        height: 1120
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b599d377a9a9c94e95f76b2e2c1b302
+      internalID: 638864212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_ArenaBarrier_1
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 444
+        height: 1120
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d9090e3b093d941af4e487a0caae8c
+      internalID: 105320650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_ArenaBarrier_2
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 0
+        width: 444
+        height: 1120
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5d42ed2148530845989d5eb802b4b7b
+      internalID: 1055260577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_ArenaBarrier_3
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 0
+        width: 444
+        height: 1120
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d14f7c1bac6f8a84fab6bdc86557e428
+      internalID: -305050098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 322738118be7417478164ac081a31a4d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FX_ArenaBarrier_0: 638864212
+      FX_ArenaBarrier_1: 105320650
+      FX_ArenaBarrier_2: 1055260577
+      FX_ArenaBarrier_3: -305050098
+      FX_ArenaBarrier_Sheet_0: 1350350543038863367
+      FX_ArenaBarrier_Sheet_1: 3014021326686410264
+      FX_ArenaBarrier_Sheet_10: 7152074689000281757
+      FX_ArenaBarrier_Sheet_11: 9019844104649672181
+      FX_ArenaBarrier_Sheet_12: -8874533650325908292
+      FX_ArenaBarrier_Sheet_13: -8018194170625581568
+      FX_ArenaBarrier_Sheet_14: -882329320184696633
+      FX_ArenaBarrier_Sheet_15: -2852611761539237474
+      FX_ArenaBarrier_Sheet_16: -5342951077076467316
+      FX_ArenaBarrier_Sheet_17: -8204777588329366624
+      FX_ArenaBarrier_Sheet_18: -8377597765493829113
+      FX_ArenaBarrier_Sheet_19: 6431235157784868129
+      FX_ArenaBarrier_Sheet_2: -1854521205248231205
+      FX_ArenaBarrier_Sheet_20: 602770256816618376
+      FX_ArenaBarrier_Sheet_21: -8367141151173142360
+      FX_ArenaBarrier_Sheet_22: 6483123328581163895
+      FX_ArenaBarrier_Sheet_3: -7274895210385529039
+      FX_ArenaBarrier_Sheet_4: 140942153544522799
+      FX_ArenaBarrier_Sheet_5: -489986070433129861
+      FX_ArenaBarrier_Sheet_6: 8557027932458543452
+      FX_ArenaBarrier_Sheet_7: 9020774761352676768
+      FX_ArenaBarrier_Sheet_8: 7496419287313593887
+      FX_ArenaBarrier_Sheet_9: -1498141274241258997
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
